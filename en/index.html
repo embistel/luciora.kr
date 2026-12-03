@@ -78,7 +78,7 @@
         <a class="pillar" href="#lmdb-archiver">
           <span class="verb">Store</span>
           <h3>LMDB Archiver</h3>
-          <p>Packs many files into one .lmdb that standard LMDB tools and Python read directly.</p>
+          <p>Packs the hundreds of thousands of files an inspection produces into one .lmdb that standard LMDB tools and Python read directly.</p>
         </a>
       </div>
     </div>
@@ -230,14 +230,21 @@
             <span class="chip plain">v0.2.0</span>
             <span class="chip plain">MIT</span>
           </div>
-          <p>An archive manager that uses LMDB (Lightning Memory-Mapped Database) as its storage.
-            It packs many files into a single .lmdb that you browse and extract like a folder.</p>
+          <p>A tool for keeping the hundreds of thousands of result files that every inspection produces under control.
+            Scattered in folders, every copy, move, delete or virus scan pays a cost for each file;
+            packed into one .lmdb, they handle like a single file. It uses LMDB (Lightning Memory-Mapped Database) as its storage.</p>
           <ul>
-            <li>The key is the UTF-8 path, the value is the file's raw bytes: no headers, so Python <code>lmdb</code> and other standard LMDB tools read and write it directly</li>
-            <li>ACID transactions with MVCC keep the previous state if an update fails midway; memory-mapped I/O</li>
-            <li>Two-way drag and drop with Explorer, Ctrl+C and Ctrl+V, double-click to open, "Extract here" menu</li>
-            <li>Optional gzip compression, verification of every record, space reclaimed after deletes (compaction)</li>
+            <li>Hundreds of thousands of result files in one .lmdb: back up, move or share them by copying one file</li>
+            <li>Browse and search inside it like a folder, and extract only the files you need</li>
+            <li>Read without extracting: the key is the UTF-8 path and the value is the raw file bytes, so Python <code>lmdb</code> and other standard LMDB tools read and write it directly</li>
+            <li>ACID transactions with MVCC keep the previous state if an add or delete fails midway; memory-mapped I/O for fast lookups</li>
+            <li>Two-way drag and drop with Explorer, Ctrl+C and Ctrl+V, "Extract here" menu, optional gzip compression, record verification, space reclaim</li>
           </ul>
+          <pre class="code"><span class="c"># Read a file by its path, no extraction (Python)</span>
+import lmdb
+env = lmdb.open("result.lmdb", subdir=False, readonly=True, lock=False)
+with env.begin() as txn:
+    img = txn.get(b"Roi_0/Defect_000123.bmp")</pre>
           <div class="links">
             <a class="btn primary" href="https://github.com/embistel/LMDBArchiver/releases/latest">Download (MSI)</a>
             <a class="btn" href="https://github.com/embistel/LMDBArchiver">GitHub</a>

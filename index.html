@@ -77,7 +77,7 @@
         <a class="pillar" href="#lmdb-archiver">
           <span class="verb">보관</span>
           <h3>LMDB Archiver</h3>
-          <p>수많은 파일을 .lmdb 하나에 담고, 표준 LMDB 도구나 Python으로 바로 읽습니다.</p>
+          <p>검사 결과로 나오는 수십만 개의 파일을 .lmdb 하나에 담고, 표준 LMDB 도구나 Python으로 바로 읽습니다.</p>
         </a>
       </div>
     </div>
@@ -228,14 +228,21 @@
             <span class="chip plain">v0.2.0</span>
             <span class="chip plain">MIT</span>
           </div>
-          <p>LMDB(Lightning Memory-Mapped Database)를 저장소로 쓰는 아카이브 관리자입니다.
-            수많은 파일을 .lmdb 하나에 담고, 탐색기처럼 둘러보고 꺼낼 수 있습니다.</p>
+          <p>검사가 끝날 때마다 쏟아지는 수십만 개의 결과 파일을 쾌적하게 관리하는 도구입니다.
+            폴더에 흩어 두면 복사·이동·삭제나 백신 검사 때마다 파일 하나하나에 시간이 들지만,
+            .lmdb 하나로 묶으면 파일 한 개처럼 다룰 수 있습니다. 저장소로는 LMDB(Lightning Memory-Mapped Database)를 씁니다.</p>
           <ul>
-            <li>키는 UTF-8 경로, 값은 파일 원본 바이트: 헤더가 없어 Python <code>lmdb</code> 등 표준 LMDB 도구로 바로 읽고 씀</li>
-            <li>ACID 트랜잭션과 MVCC로 업데이트가 중간에 실패해도 이전 상태 유지, 메모리 맵 I/O</li>
-            <li>탐색기와 양방향 끌어놓기, Ctrl+C·Ctrl+V, 더블클릭 열기와 "여기에 풀기" 메뉴</li>
-            <li>선택적 gzip 압축, 모든 레코드 검증, 삭제 후 공간 회수(compaction)</li>
+            <li>수십만 개의 결과 파일을 .lmdb 하나로: 백업·이동·공유가 파일 한 개 복사로 끝남</li>
+            <li>안을 폴더처럼 둘러보고 검색하고, 필요한 파일만 골라 꺼내기</li>
+            <li>풀지 않고 바로 읽기: 키는 UTF-8 경로, 값은 원본 바이트라 Python <code>lmdb</code> 등 표준 LMDB 도구로 바로 읽고 씀</li>
+            <li>ACID 트랜잭션과 MVCC로 추가·삭제가 중간에 실패해도 이전 상태 유지, 메모리 맵 I/O로 빠른 조회</li>
+            <li>탐색기와 양방향 끌어놓기, Ctrl+C·Ctrl+V, "여기에 풀기" 메뉴, 선택적 gzip 압축, 레코드 검증, 공간 회수</li>
           </ul>
+          <pre class="code"><span class="c"># 풀지 않고 경로로 바로 읽기 (Python)</span>
+import lmdb
+env = lmdb.open("result.lmdb", subdir=False, readonly=True, lock=False)
+with env.begin() as txn:
+    img = txn.get(b"Roi_0/Defect_000123.bmp")</pre>
           <div class="links">
             <a class="btn primary" href="https://github.com/embistel/LMDBArchiver/releases/latest">다운로드 (MSI)</a>
             <a class="btn" href="https://github.com/embistel/LMDBArchiver">GitHub</a>

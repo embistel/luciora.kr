@@ -188,3 +188,8 @@ section + section:not(.alt) { border-top: 1px solid var(--line); }
   .cases, .audience { grid-template-columns: 1fr; }
   .bar-row { grid-template-columns: 78px 1fr 64px; }
 }
+
+/* ---- code sample */
+pre.code { margin: 0 0 22px; padding: 14px 16px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px;
+  overflow-x: auto; font: 13.5px/1.6 Consolas, "SFMono-Regular", Menlo, monospace; color: var(--ink); }
+pre.code .c { color: var(--ink-3); }
