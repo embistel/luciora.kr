@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luciora — Vision Research</title>
+<meta name="description" content="Luciora는 마법같은 영상처리 도구를 만듭니다. 대용량 영상을 빠르게 보고, 압축하고, 보관하는 Deneb, Vyra, LMDB Archiver.">
+<link rel="canonical" href="https://www.luciora.kr/">
+<link rel="alternate" hreflang="ko" href="https://www.luciora.kr/">
+<link rel="alternate" hreflang="en" href="https://www.luciora.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.luciora.kr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luciora">
+<meta property="og:title" content="Luciora — Vision Research">
+<meta property="og:description" content="마법같은 영상처리 도구를 만듭니다. Deneb, Vyra, LMDB Archiver.">
+<meta property="og:url" content="https://www.luciora.kr/">
+<meta property="og:locale" content="ko_KR">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0e13" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/img/luciora-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Luciora 홈">
+      <img src="assets/img/luciora-mark.svg" alt="" width="26" height="26">
+      <span>Luciora</span>
+    </a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#projects">프로젝트</a>
+      <a href="#htj2k">HTJ2K</a>
+      <a href="#about">회사 소개</a>
+      <a href="#contact">연락처</a>
+    </nav>
+    <a class="lang" href="en/" hreflang="en" lang="en">EN</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Vision Research</p>
+      <h1>마법같은 영상처리 도구를 만듭니다</h1>
+      <p class="lead">설정하고 익히느라 고생하는 프로그램이 아니라, 열면 문제가 풀리는 영상처리 소프트웨어를 만듭니다.
+        세 프로젝트 모두 MIT 라이선스 오픈소스로 GitHub에 공개되어 있습니다.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">프로젝트 보기</a>
+        <a class="btn" href="https://github.com/embistel">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>회사 소개</h2>
+        <p>Luciora는 영상처리 소프트웨어를 연구하고 만드는 회사입니다. 목표는 설정이 복잡하고 다루기 어려운 프로그램이 아니라,
+          마법처럼 문제를 해결해 주는 도구입니다. 이름에도 그런 여신의 이미지를 담았습니다.
+          지금 공개한 세 도구는 영상 데이터가 느려지는 세 단계, 화면에 띄우기·용량 줄이기·오래 보관하기를 빠르게 만듭니다.</p>
+      </div>
+      <div class="pillars">
+        <a class="pillar" href="#deneb">
+          <span class="verb">보기</span>
+          <h3>Deneb</h3>
+          <p>HTJ2K·JPEG 2000처럼 큰 영상을 실행 즉시 화면에 띄우고 픽셀 값까지 확인합니다.</p>
+        </a>
+        <a class="pillar" href="#vyra">
+          <span class="verb">압축</span>
+          <h3>Vyra</h3>
+          <p>GPU로 7z·zip·gz를 만들되, 결과는 어느 PC에서나 열리는 표준 포맷 그대로입니다.</p>
+        </a>
+        <a class="pillar" href="#lmdb-archiver">
+          <span class="verb">보관</span>
+          <h3>LMDB Archiver</h3>
+          <p>수많은 파일을 .lmdb 하나에 담고, 표준 LMDB 도구나 Python으로 바로 읽습니다.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="htj2k">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">HTJ2K · .jph</p>
+        <h2>더 작게 저장하고, 훨씬 빨리 읽습니다</h2>
+        <p>HTJ2K(High-Throughput JPEG 2000)는 2019년에 표준이 된 JPEG 2000의 고속 버전(ISO/IEC 15444-15)입니다.
+          무손실로 저장해 픽셀 값이 하나도 바뀌지 않고, 영상을 작은 블록으로 나눠 따로 부호화하기 때문에
+          GPU가 수천 개 블록을 한꺼번에 풀 수 있습니다. 실제 검사 영상으로 확인한 두 사례입니다.</p>
+      </div>
+      <div class="cases">
+        <article class="case">
+          <div class="case-tag">사례 1 · BMP → JPH</div>
+          <h3>저장 용량 39% 절감</h3>
+          <p>검사 영상 프레임 193,841장(3.5 TB)을 무손실 JPH로 바꿨습니다.</p>
+          <div class="bars" role="img" aria-label="전체 용량: 변환 전 3,525 GB, JPH 변환 후 2,136 GB">
+            <div class="bar-row"><span class="bar-label">변환 전</span><span class="bar-track"><span class="bar" style="width:100%"></span></span><span class="bar-value">3,525 GB</span></div>
+            <div class="bar-row hi"><span class="bar-label">JPH</span><span class="bar-track"><span class="bar" style="width:60.6%"></span></span><span class="bar-value">2,136 GB</span></div>
+          </div>
+          <ul class="case-notes">
+            <li>BMP는 원래 크기의 41%로, gzip으로 압축해 둔 BMP(.bmp.gz)도 67%로 줄었습니다.</li>
+            <li>파일마다 다시 디코딩해 원본과 픽셀이 같은지 확인한 뒤에만 원본을 지웠습니다.</li>
+          </ul>
+        </article>
+        <article class="case">
+          <div class="case-tag">사례 2 · PNG → JPH</div>
+          <h3>프레임 로딩 약 12배 빠르게</h3>
+          <p>6400×4096 8-bit 프레임 한 장을 메모리로 디코딩하는 시간입니다.</p>
+          <div class="bars" role="img" aria-label="디코딩 시간: PNG 388 ms, JPH CPU 160 ms, JPH GPU 32 ms">
+            <div class="bar-row"><span class="bar-label">PNG</span><span class="bar-track"><span class="bar" style="width:100%"></span></span><span class="bar-value">388 ms</span></div>
+            <div class="bar-row"><span class="bar-label">JPH · CPU</span><span class="bar-track"><span class="bar" style="width:41.2%"></span></span><span class="bar-value">160 ms</span></div>
+            <div class="bar-row hi"><span class="bar-label">JPH · GPU</span><span class="bar-track"><span class="bar" style="width:8.2%"></span></span><span class="bar-value">32 ms</span></div>
+          </div>
+          <ul class="case-notes">
+            <li>PNG는 압축(deflate)과 행 필터가 앞 데이터에 이어져 있어 한 장을 여러 코어나 GPU로 나눠 풀기 어렵습니다.</li>
+            <li>용량은 PNG와 비슷하고(약 98%), 픽셀은 비트 단위로 같습니다.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="fn">측정: Xeon E5-2698 v3, RTX 3090, Windows 10. 디코딩 시간은 <code>deneb-cli bench</code>로 실제 프레임 2장을 각각 12번 디코딩한
+        최단 시간의 평균입니다(파일은 디스크 캐시에 있는 상태). GPU 초기화(약 0.5초)는 프로그램을 시작할 때 한 번만 들어 제외했습니다.
+        PNG는 libspng, JPH는 OpenJPH(CPU)와 NVIDIA nvJPEG2000(GPU)으로 디코딩했습니다.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>프로젝트</h2>
+        <p>세 프로젝트 모두 MIT 라이선스 오픈소스이며, 소스 코드와 설치 파일은 GitHub에 있습니다.</p>
+      </div>
+
+      <article class="project" id="deneb">
+        <div>
+          <h3><img src="assets/img/deneb-icon.png" alt="" width="36" height="36">Deneb</h3>
+          <div class="meta">
+            <span class="chip">이미지 뷰어</span>
+            <span class="chip plain">Windows 10/11</span>
+            <span class="chip plain">v1.2.0</span>
+            <span class="chip plain">MIT</span>
+          </div>
+          <p>Windows용 고속 GPU 이미지 뷰어입니다. 누구에게나 빠른 JPEG 뷰어이고, 머신비전·검사 영상을 다루는
+            전문가에게는 HTJ2K(.jph)를 GPU로 바로 여는 JPH 뷰어입니다. JPEG 2000, JPEG XL, AVIF, HEIC, EXR 등도 엽니다.</p>
+          <div class="links">
+            <a class="btn primary" href="https://github.com/embistel/Deneb/releases/latest">다운로드</a>
+            <a class="btn" href="https://github.com/embistel/Deneb">GitHub</a>
+            <span class="note">Microsoft Store 배포 준비 중</span>
+          </div>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/deneb-overview.webp" width="1280" height="720" loading="lazy"
+               alt="Deneb로 연 16K HTJ2K 웨이퍼 영상과 화면 위 정보 표시">
+        </figure>
+        <div class="audience">
+          <div class="card">
+            <div class="case-tag">모든 사용자에게</div>
+            <h4>가장 빠른 JPEG 뷰어</h4>
+            <ul>
+              <li>20 MP 사진이 209 ms 만에 화면에: 비교한 뷰어 중 가장 빠르고, 그다음으로 빠른 뷰어보다 2.6–4.1배¹</li>
+              <li>열기 애니메이션 없이 창이 바로 뜨고, 큰 JPEG은 여러 코어로 나눠 디코딩</li>
+              <li>JPEG XL, AVIF, HEIC, WebP 같은 최신 포맷도 지원</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="case-tag">전문가에게</div>
+            <h4>쾌적한 JPH(HTJ2K) 뷰어</h4>
+            <ul>
+              <li>16384×8192 12-bit HTJ2K(145 MB)가 더블클릭 후 약 0.2초 만에 화면에</li>
+              <li>NVIDIA nvJPEG2000으로 GPU 디코딩, GPU가 없으면 CPU 타일 병렬 디코딩</li>
+              <li>픽셀 단위 확대와 픽셀 값 격자, 원본 비트 깊이(12·16-bit) 그대로</li>
+              <li>PageUp/Down으로 넘길 때 앞뒤 프레임을 미리 GPU에 올려 바로 표시</li>
+              <li>ROI를 원본 값 그대로 복사하거나 무손실 JPH로 저장, .bmp.gz 바로 열기, 탐색기 썸네일</li>
+            </ul>
+          </div>
+        </div>
+        <figure class="chart">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/img/bench-jpeg-dark.svg">
+            <img src="assets/img/bench-jpeg-light.svg" width="1000" height="392" loading="lazy"
+                 alt="JPEG 열기 시간 비교: Deneb 1.2.0은 2 MP 182 ms, 20 MP 209 ms, 45 MP 317 ms로 비교한 뷰어 중 가장 빠름">
+          </picture>
+          <figcaption>¹ JPEG를 열 때 실행부터 사진이 화면에 보일 때까지의 시간(중앙값, 낮을수록 빠름).
+            Xeon E5-2698 v3, RTX 3090, Windows 10에서 측정.
+            측정 방법과 전체 결과: <a href="https://github.com/embistel/Deneb#다른-뷰어와-비교-jpeg">Deneb README</a></figcaption>
+        </figure>
+      </article>
+
+      <article class="project flip" id="vyra">
+        <div>
+          <h3>Vyra</h3>
+          <div class="meta">
+            <span class="chip">GPU 압축</span>
+            <span class="chip plain">Windows</span>
+            <span class="chip plain">개발 중</span>
+            <span class="chip plain">MIT</span>
+          </div>
+          <p>NVIDIA nvCOMP 기반 압축 프로그램입니다. GPU(또는 모든 CPU 코어)로 압축하면서 결과는
+            표준 7z·zip·.gz·.lz4로 만들어, 다른 PC에서도 7-Zip·Windows 탐색기·gzip으로 그대로 열립니다.</p>
+          <ul>
+            <li>4.0 GiB 파일을 1.31초에 .7z로 압축: 7-Zip의 가장 빠른 설정(-mx1)보다 5.2배²</li>
+            <li>GPU가 없으면 모든 CPU 코어로 같은 포맷을 만들고, Auto가 더 빠른 쪽을 고름</li>
+            <li>탐색기 오른쪽 클릭 메뉴(관리자 권한 불필요), 끌어놓기, 한국어·영어 UI, 명령줄 도구</li>
+          </ul>
+          <p class="fn">² 2× Xeon E5-2698 v3, RTX 3090, NVMe SSD, Windows 10에서 측정. 속도를 위해 압축률을 양보하므로
+            파일은 7-Zip LZMA2보다 큽니다(27.6% vs 12.2%).
+            조건: <a href="https://github.com/embistel/Vyra#performance-v02-measured">Vyra README</a></p>
+          <div class="links">
+            <a class="btn primary" href="https://github.com/embistel/Vyra">GitHub</a>
+            <span class="note">설치 파일 준비 중</span>
+          </div>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/vyra-main-window.webp" width="798" height="720" loading="lazy"
+               alt="Vyra 메인 창: .7z 압축 파일의 내용 목록과 사용 중인 GPU 표시">
+        </figure>
+      </article>
+
+      <article class="project" id="lmdb-archiver">
+        <div>
+          <h3>LMDB Archiver</h3>
+          <div class="meta">
+            <span class="chip">아카이브 관리자</span>
+            <span class="chip plain">Windows</span>
+            <span class="chip plain">v0.2.0</span>
+            <span class="chip plain">MIT</span>
+          </div>
+          <p>LMDB(Lightning Memory-Mapped Database)를 저장소로 쓰는 아카이브 관리자입니다.
+            수많은 파일을 .lmdb 하나에 담고, 탐색기처럼 둘러보고 꺼낼 수 있습니다.</p>
+          <ul>
+            <li>키는 UTF-8 경로, 값은 파일 원본 바이트: 헤더가 없어 Python <code>lmdb</code> 등 표준 LMDB 도구로 바로 읽고 씀</li>
+            <li>ACID 트랜잭션과 MVCC로 업데이트가 중간에 실패해도 이전 상태 유지, 메모리 맵 I/O</li>
+            <li>탐색기와 양방향 끌어놓기, Ctrl+C·Ctrl+V, 더블클릭 열기와 "여기에 풀기" 메뉴</li>
+            <li>선택적 gzip 압축, 모든 레코드 검증, 삭제 후 공간 회수(compaction)</li>
+          </ul>
+          <div class="links">
+            <a class="btn primary" href="https://github.com/embistel/LMDBArchiver/releases/latest">다운로드 (MSI)</a>
+            <a class="btn" href="https://github.com/embistel/LMDBArchiver">GitHub</a>
+          </div>
+        </div>
+        <figure class="shot">
+          <img src="assets/img/lmdb-archive-browser.webp" width="1000" height="606" loading="lazy"
+               alt="LMDB Archiver에서 아카이브 안의 폴더와 파일을 둘러보는 화면">
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>연락처</h2>
+        <p>제품 문의와 협업 제안을 기다립니다.</p>
+      </div>
+      <div class="contact">
+        <div class="card">
+          <h3>이메일</h3>
+          <p><a href="mailto:embistel@luciora.kr">embistel@luciora.kr</a></p>
+        </div>
+        <div class="card">
+          <h3>버그 신고·기능 제안</h3>
+          <p>각 프로젝트의 GitHub Issues로 받습니다: <a href="https://github.com/embistel">github.com/embistel</a></p>
+        </div>
+      </div>
+          </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Luciora</span>
+    <a href="privacy/">개인정보 처리방침</a>
+    <a href="https://github.com/embistel">GitHub</a>
+    <a class="spacer" href="en/" hreflang="en" lang="en">English</a>
+  </div>
+</footer>
+
+</body>
+</html>
