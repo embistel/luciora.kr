@@ -141,7 +141,7 @@
           <div class="meta">
             <span class="chip">Image viewer</span>
             <span class="chip plain">Windows 10/11</span>
-            <span class="chip plain">v1.2.0</span>
+            <span class="chip plain">v1.2.2</span>
             <span class="chip plain">MIT</span>
           </div>
           <p>A fast GPU image viewer for Windows. For everyone it is a fast JPEG viewer; for professionals working with
@@ -162,7 +162,7 @@
             <div class="case-tag">For everyone</div>
             <h4>The fastest JPEG viewer we tested</h4>
             <ul>
-              <li>A 20 MP photo on screen in 209 ms: the fastest viewer compared, 2.6–3.9× faster than the next fastest¹</li>
+              <li>A 20 MP photo on screen in 209 ms: the fastest viewer compared, 2.0–2.9× faster than the next fastest¹</li>
               <li>The window appears with no opening animation, and large JPEGs are decoded across several cores</li>
               <li>Newer formats too: JPEG XL, AVIF, HEIC, WebP</li>
             </ul>
@@ -182,11 +182,12 @@
         <figure class="chart">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="../assets/img/bench-jpeg-dark.svg">
-            <img src="../assets/img/bench-jpeg-light.svg" width="1000" height="419" loading="lazy"
+            <img src="../assets/img/bench-jpeg-light.svg" width="1000" height="522" loading="lazy"
                  alt="JPEG open time by viewer: Deneb 1.2.0 shows a 2 MP photo in 182 ms, 20 MP in 209 ms and 45 MP in 317 ms, the fastest of the viewers compared">
           </picture>
           <figcaption>¹ Time from launch until the JPEG is visible on screen (median, lower is faster).
             Measured on a Xeon E5-2698 v3 with an RTX 3090, Windows 10.
+            Glide (Speed Boost) was opened by Glide already running in the background; every other viewer was started fresh each time.
             Method and full results: <a href="https://github.com/embistel/Deneb/blob/main/README.en.md#compared-with-other-viewers-jpeg">Deneb README</a></figcaption>
         </figure>
       </article>
