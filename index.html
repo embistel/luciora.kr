@@ -15,8 +15,8 @@
 <meta property="og:description" content="마법같은 영상처리 도구를 만듭니다. Deneb, Vyra, LMDB Archiver.">
 <meta property="og:url" content="https://www.luciora.kr/">
 <meta property="og:locale" content="ko_KR">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0e13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf6ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#140c06" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/img/luciora-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -25,12 +25,11 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./" aria-label="Luciora 홈">
-      <img src="assets/img/luciora-mark.svg" alt="" width="26" height="26">
-      <span>Luciora</span>
+      <img class="emblem" src="assets/img/luciora-emblem.svg" alt="" width="40" height="40">
+      <img class="wordmark" src="assets/img/luciora-wordmark.svg" alt="" width="63" height="46">
     </a>
     <nav class="nav" aria-label="주 메뉴">
       <a href="#projects">프로젝트</a>
-      <a href="#htj2k">HTJ2K</a>
       <a href="#about">회사 소개</a>
       <a href="#contact">연락처</a>
     </nav>
@@ -40,90 +39,56 @@
 
 <main>
   <div class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/img/luciora-splash-1024.webp"
+           srcset="assets/img/luciora-splash-640.webp 640w, assets/img/luciora-splash-1024.webp 1024w"
+           sizes="(max-width: 860px) 100vw, 760px" width="1024" height="1024" fetchpriority="high" alt="">
+    </div>
     <div class="wrap">
-      <p class="eyebrow">Vision Research</p>
-      <h1>마법같은 영상처리 도구를 만듭니다</h1>
-      <p class="lead">설정하고 익히느라 고생하는 프로그램이 아니라, 열면 문제가 풀리는 영상처리 소프트웨어를 만듭니다.
-        세 프로젝트 모두 MIT 라이선스 오픈소스로 GitHub에 공개되어 있습니다.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">프로젝트 보기</a>
-        <a class="btn" href="https://github.com/embistel">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          GitHub
-        </a>
+      <div class="hero-text">
+        <div class="lockup">
+          <img src="assets/img/luciora-wordmark.svg" alt="Luciora" width="214" height="156">
+          <p class="lockup-sub">Vision Research</p>
+        </div>
+        <h1>마법같은 영상처리 도구를 만듭니다</h1>
+        <div class="actions">
+          <a class="btn primary" href="#projects">프로젝트 보기</a>
+          <a class="btn" href="https://github.com/embistel">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </div>
       </div>
     </div>
   </div>
 
   <section class="alt" id="about">
     <div class="wrap">
-      <div class="section-head">
-        <h2>회사 소개</h2>
-        <p>Luciora는 영상처리 소프트웨어를 연구하고 만드는 회사입니다. 목표는 설정이 복잡하고 다루기 어려운 프로그램이 아니라,
-          마법처럼 문제를 해결해 주는 도구입니다. 이름에도 그런 여신의 이미지를 담았습니다.
-          지금 공개한 세 도구는 영상 데이터가 느려지는 세 단계, 화면에 띄우기·용량 줄이기·오래 보관하기를 빠르게 만듭니다.</p>
+      <div class="about">
+        <img class="about-emblem" src="assets/img/luciora-emblem.svg" alt="" width="168" height="168">
+        <div class="section-head">
+          <h2>회사 소개</h2>
+          <p>Luciora는 영상처리 소프트웨어를 연구하고 만드는 회사입니다. 목표는 설정이 복잡하고 다루기 어려운 프로그램이 아니라,
+            마법처럼 문제를 해결해 주는 도구입니다. 이름에도 그런 여신의 이미지를 담았습니다.</p>
+        </div>
       </div>
       <div class="pillars">
         <a class="pillar" href="#deneb">
           <span class="verb">보기</span>
-          <h3>Deneb</h3>
+          <h3><img src="assets/img/deneb-icon.png" alt="" width="30" height="30">Deneb</h3>
           <p>HTJ2K·JPEG 2000처럼 큰 영상을 실행 즉시 화면에 띄우고 픽셀 값까지 확인합니다.</p>
         </a>
         <a class="pillar" href="#vyra">
           <span class="verb">압축</span>
-          <h3>Vyra</h3>
-          <p>GPU로 7z·zip·gz를 만들되, 결과는 어느 PC에서나 열리는 표준 포맷 그대로입니다.</p>
+          <h3><img src="assets/img/vyra-icon.svg" alt="" width="30" height="30">Vyra</h3>
+          <p>GPU로 압축하고 풀되, 결과는 어느 PC에서나 열리는 표준 7z·zip 그대로입니다.</p>
         </a>
         <a class="pillar" href="#lmdb-archiver">
           <span class="verb">보관</span>
-          <h3>LMDB Archiver</h3>
+          <h3><img src="assets/img/lmdb-archiver-icon.svg" alt="" width="30" height="30">LMDB Archiver</h3>
           <p>검사 결과로 나오는 수십만 개의 파일을 .lmdb 하나에 담고, 표준 LMDB 도구나 Python으로 바로 읽습니다.</p>
         </a>
       </div>
-    </div>
-  </section>
-
-  <section id="htj2k">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">HTJ2K · .jph</p>
-        <h2>더 작게 저장하고, 훨씬 빨리 읽습니다</h2>
-        <p>HTJ2K(High-Throughput JPEG 2000)는 2019년에 표준이 된 JPEG 2000의 고속 버전(ISO/IEC 15444-15)입니다.
-          무손실로 저장해 픽셀 값이 하나도 바뀌지 않고, 영상을 작은 블록으로 나눠 따로 부호화하기 때문에
-          GPU가 수천 개 블록을 한꺼번에 풀 수 있습니다. 실제 검사 영상으로 확인한 두 사례입니다.</p>
-      </div>
-      <div class="cases">
-        <article class="case">
-          <div class="case-tag">사례 1 · BMP → JPH</div>
-          <h3>저장 용량 39% 절감</h3>
-          <p>검사 영상 프레임 193,841장(3.5 TB)을 무손실 JPH로 바꿨습니다.</p>
-          <div class="bars" role="img" aria-label="전체 용량: 변환 전 3,525 GB, JPH 변환 후 2,136 GB">
-            <div class="bar-row"><span class="bar-label">변환 전</span><span class="bar-track"><span class="bar" style="width:100%"></span></span><span class="bar-value">3,525 GB</span></div>
-            <div class="bar-row hi"><span class="bar-label">JPH</span><span class="bar-track"><span class="bar" style="width:60.6%"></span></span><span class="bar-value">2,136 GB</span></div>
-          </div>
-          <ul class="case-notes">
-            <li>BMP는 원래 크기의 41%로, gzip으로 압축해 둔 BMP(.bmp.gz)도 67%로 줄었습니다.</li>
-            <li>파일마다 다시 디코딩해 원본과 픽셀이 같은지 확인한 뒤에만 원본을 지웠습니다.</li>
-          </ul>
-        </article>
-        <article class="case">
-          <div class="case-tag">사례 2 · PNG → JPH</div>
-          <h3>프레임 로딩 약 12배 빠르게</h3>
-          <p>6400×4096 8-bit 프레임 한 장을 메모리로 디코딩하는 시간입니다.</p>
-          <div class="bars" role="img" aria-label="디코딩 시간: PNG 388 ms, JPH CPU 160 ms, JPH GPU 32 ms">
-            <div class="bar-row"><span class="bar-label">PNG</span><span class="bar-track"><span class="bar" style="width:100%"></span></span><span class="bar-value">388 ms</span></div>
-            <div class="bar-row"><span class="bar-label">JPH · CPU</span><span class="bar-track"><span class="bar" style="width:41.2%"></span></span><span class="bar-value">160 ms</span></div>
-            <div class="bar-row hi"><span class="bar-label">JPH · GPU</span><span class="bar-track"><span class="bar" style="width:8.2%"></span></span><span class="bar-value">32 ms</span></div>
-          </div>
-          <ul class="case-notes">
-            <li>PNG는 압축(deflate)과 행 필터가 앞 데이터에 이어져 있어 한 장을 여러 코어나 GPU로 나눠 풀기 어렵습니다.</li>
-            <li>용량은 PNG와 비슷하고(약 98%), 픽셀은 비트 단위로 같습니다.</li>
-          </ul>
-        </article>
-      </div>
-      <p class="fn">측정: Xeon E5-2698 v3, RTX 3090, Windows 10. 디코딩 시간은 <code>deneb-cli bench</code>로 실제 프레임 2장을 각각 12번 디코딩한
-        최단 시간의 평균입니다(파일은 디스크 캐시에 있는 상태). GPU 초기화(약 0.5초)는 프로그램을 시작할 때 한 번만 들어 제외했습니다.
-        PNG는 libspng, JPH는 OpenJPH(CPU)와 NVIDIA nvJPEG2000(GPU)으로 디코딩했습니다.</p>
     </div>
   </section>
 
@@ -140,7 +105,7 @@
           <div class="meta">
             <span class="chip">이미지 뷰어</span>
             <span class="chip plain">Windows 10/11</span>
-            <span class="chip plain">v1.2.6</span>
+            <span class="chip plain">v1.5.0</span>
             <span class="chip plain">MIT</span>
           </div>
           <p>Windows용 고속 GPU 이미지 뷰어입니다. 누구에게나 빠른 JPEG 뷰어이고, 머신비전·검사 영상을 다루는
@@ -186,43 +151,92 @@
           <figcaption>¹ JPEG를 열 때 실행부터 사진이 화면에 보일 때까지의 시간(중앙값, 낮을수록 빠름).
             Xeon E5-2698 v3, RTX 3090, Windows 10에서 측정.
             Glide (Speed Boost)는 백그라운드에 미리 떠 있는 Glide가 연 값이고, 나머지는 모두 매번 새로 실행한 값입니다.
-            측정 방법과 전체 결과: <a href="https://github.com/embistel/Deneb#다른-뷰어와-비교-jpeg">Deneb README</a></figcaption>
+            측정 방법과 전체 결과: <a href="https://github.com/embistel/Deneb/blob/main/docs/performance.ko.md#다른-뷰어와-비교-jpeg">Deneb 성능 문서</a></figcaption>
         </figure>
+        <div class="giga">
+          <div class="case-tag">13억 화소 JPEG</div>
+          <h4>NASA 카리나 성운 모자이크, 2.3초 만에 화면에</h4>
+          <p>NASA 로먼 우주망원경이 찍은 45680×28406(13억 화소), 1.3 GB JPEG 한 장을 실행부터 화면에 보일 때까지 걸린 시간입니다(3회 중앙값, 낮을수록 빠름). Deneb는 이미지 전체를 메모리에 풀어 두고 화면에 보이는 타일만 GPU로 보내므로,
+            어느 부분이든 바로 원본 화소까지 확대할 수 있습니다.</p>
+          <figure class="giga-sample">
+            <div class="giga-overview">
+              <img src="assets/img/deneb-carina-overview.webp" width="1280" height="796" loading="lazy"
+                   alt="카리나 성운 모자이크 전체. 오른쪽 붉은 성운에 작은 금색 네모 표시">
+              <span class="giga-mark" aria-hidden="true"></span>
+            </div>
+            <img src="assets/img/deneb-carina-100.webp" width="1200" height="750" loading="lazy"
+                 alt="금색 네모 부분을 원본 100%로 자른 것: 붉은 성운 속 별무리">
+            <figcaption>왼쪽은 전체, 오른쪽은 왼쪽의 작은 금색 네모를 원본 100%로 자른 것(1200×750 화소)입니다. 이미지: NASA, STScI, Caltech/IPAC (STScI 2026-211a, Gum 31)</figcaption>
+          </figure>
+          <div class="bars wide" role="img" aria-label="13억 화소 JPEG 화면 표시 시간: Deneb 1.4.0 2.3초, 다른 뷰어 17.1초에서 42.9초">
+            <div class="bar-row hi"><span class="bar-label">Deneb 1.4.0</span><span class="bar-track"><span class="bar" style="width:5.4%"></span></span><span class="bar-value">2.3 s</span></div>
+            <div class="bar-row"><span class="bar-label">QuickView 6.59</span><span class="bar-track"><span class="bar" style="width:39.9%"></span></span><span class="bar-value">17.1 s</span></div>
+            <div class="bar-row"><span class="bar-label">Glide 5.2.9</span><span class="bar-track"><span class="bar" style="width:40.6%"></span></span><span class="bar-value">17.4 s</span></div>
+            <div class="bar-row"><span class="bar-label">Imagine 2.6.5</span><span class="bar-track"><span class="bar" style="width:44.3%"></span></span><span class="bar-value">19.0 s</span></div>
+            <div class="bar-row"><span class="bar-label">ImageGlass 10.0.6</span><span class="bar-track"><span class="bar" style="width:50.6%"></span></span><span class="bar-value">21.7 s</span></div>
+            <div class="bar-row"><span class="bar-label">HoneyView 5.53</span><span class="bar-track"><span class="bar" style="width:58.0%"></span></span><span class="bar-value">24.9 s</span></div>
+            <div class="bar-row"><span class="bar-label">IrfanView 4.76</span><span class="bar-track"><span class="bar" style="width:59.7%"></span></span><span class="bar-value">25.6 s</span></div>
+            <div class="bar-row"><span class="bar-label">Windows 사진 뷰어</span><span class="bar-track"><span class="bar" style="width:67.1%"></span></span><span class="bar-value">28.8 s</span></div>
+            <div class="bar-row"><span class="bar-label">FastStone 8.0</span><span class="bar-track"><span class="bar" style="width:81.8%"></span></span><span class="bar-value">35.1 s</span></div>
+            <div class="bar-row"><span class="bar-label">qView 7.1</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">42.9 s</span></div>
+          </div>
+          <p class="fn">측정: Xeon E5-2698 v3, RTX 3090, Windows 10. 모든 뷰어를 매번 새로 실행했고(Glide는 Speed Boost 없이), JPEGView·XnView MP·nomacs는 120초 안에 사진을 보여 주지 못했습니다. 자세한 조건: <a href="https://github.com/embistel/Deneb/blob/main/docs/performance.ko.md#다른-뷰어와-비교-13억-화소-jpeg">Deneb 성능 문서</a></p>
+        </div>
       </article>
 
       <article class="project flip" id="vyra">
         <div>
-          <h3>Vyra</h3>
+          <h3><img src="assets/img/vyra-icon.svg" alt="" width="36" height="36">Vyra</h3>
           <div class="meta">
-            <span class="chip">GPU 압축</span>
+            <span class="chip">GPU 압축·해제</span>
             <span class="chip plain">Windows</span>
-            <span class="chip plain">개발 중</span>
+            <span class="chip plain">v0.3</span>
             <span class="chip plain">MIT</span>
           </div>
-          <p>NVIDIA nvCOMP 기반 압축 프로그램입니다. GPU(또는 모든 CPU 코어)로 압축하면서 결과는
-            표준 7z·zip·.gz·.lz4로 만들어, 다른 PC에서도 7-Zip·Windows 탐색기·gzip으로 그대로 열립니다.</p>
+          <p>NVIDIA nvCOMP로 압축(인코딩)과 해제(디코딩)를 GPU에서 병렬로 처리하는 압축 프로그램입니다.
+            결과는 표준 7z·zip·gz·lz4라서 다른 PC에서도 7-Zip이나 Windows 탐색기로 그대로 열립니다.</p>
           <ul>
-            <li>4.0 GiB 파일을 1.31초에 .7z로 압축: 7-Zip의 가장 빠른 설정(-mx1)보다 5.2배²</li>
-            <li>GPU가 없으면 모든 CPU 코어로 같은 포맷을 만들고, Auto가 더 빠른 쪽을 고름</li>
-            <li>탐색기 오른쪽 클릭 메뉴(관리자 권한 불필요), 끌어놓기, 한국어·영어 UI, 명령줄 도구</li>
+            <li>GPU 인코딩: 데이터를 64 KiB 조각으로 나눠 수천 개를 한꺼번에 압축하고, CRC32 계산과 포맷 조립까지 GPU에서 처리</li>
+            <li>GPU 디코딩: LZ4·Zstd 블록을 GPU에서 병렬로 풀고 모든 검사합을 확인</li>
+            <li>GPU가 없거나 CPU가 더 빠른 PC에서는 모든 CPU 코어로 같은 포맷을 만듦(Auto)</li>
           </ul>
-          <p class="fn">² 2× Xeon E5-2698 v3, RTX 3090, NVMe SSD, Windows 10에서 측정. 속도를 위해 압축률을 양보하므로
-            파일은 7-Zip LZMA2보다 큽니다(27.6% vs 12.2%).
-            조건: <a href="https://github.com/embistel/Vyra#performance-v02-measured">Vyra README</a></p>
           <div class="links">
             <a class="btn primary" href="https://github.com/embistel/Vyra">GitHub</a>
             <span class="note">설치 파일 준비 중</span>
           </div>
         </div>
-        <figure class="shot">
-          <img src="assets/img/vyra-main-window.webp" width="798" height="720" loading="lazy"
-               alt="Vyra 메인 창: .7z 압축 파일의 내용 목록과 사용 중인 GPU 표시">
+        <figure class="bench">
+          <div class="bench-card">
+            <table>
+              <caption><b>압축</b> 4.0 GiB 파일 1개</caption>
+              <thead><tr><th>도구</th><th>시간</th><th>7-Zip 대비</th></tr></thead>
+              <tbody>
+                <tr><td>7-Zip 26.02 <code>-mx1</code> (가장 빠른 설정)</td><td>6.81 s</td><td><span class="x">1×</span></td></tr>
+                <tr class="hi gpu"><td>Vyra .7z LZ4 · <b>GPU</b></td><td>1.76 s</td><td><span class="x">3.9×</span></td></tr>
+                <tr class="hi"><td>Vyra .7z LZ4 · Auto</td><td>1.31 s</td><td><span class="x">5.2×</span></td></tr>
+                <tr class="hi"><td>Vyra .7z Zstd · Auto</td><td>1.35 s</td><td><span class="x">5.0×</span></td></tr>
+                <tr class="hi"><td>Vyra .zip · Auto</td><td>1.48 s</td><td><span class="x">4.6×</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="bench-card">
+            <table>
+              <caption><b>해제</b> 파일 4,043개, 2.0 GiB</caption>
+              <thead><tr><th>도구</th><th>시간</th><th>7-Zip 대비</th></tr></thead>
+              <tbody>
+                <tr><td>7-Zip 26.02 · .7z (Deflate)</td><td>24.5 s</td><td><span class="x">1×</span></td></tr>
+                <tr class="hi"><td>Vyra 0.3 .7z Zstd · Auto</td><td>3.8 s</td><td><span class="x">6.4×</span></td></tr>
+                <tr class="hi"><td>Vyra 0.3 .7z LZ4 · Auto</td><td>3.4 s</td><td><span class="x">7.2×</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption>2× Xeon E5-2698 v3(32코어), RTX 3090(PCIe 3.0), NVMe SSD, Windows 10. 실행부터 종료까지의 전체 시간이고, 압축은 5회, 해제는 3회의 중앙값입니다. Auto는 PC와 데이터에 따라 GPU와 CPU 중 빠른 쪽을 고르는데, 코어가 32개인 이 PC에서는 CPU를 골랐습니다. GPU 행은 GPU로 고정해 잰 값입니다(CUDA 시작 약 0.45초 포함). 해제는 다른 프로그램이 코어 14개를 쓰던 상태에서 쟀습니다. 속도를 위해 압축률을 양보하므로 파일은 7-Zip LZMA2보다 큽니다(LZ4 27.6%, Zstd 18.2% vs 12.2%). 조건: <a href="https://github.com/embistel/Vyra#performance-measured-compression-with-v02">Vyra README</a></figcaption>
         </figure>
       </article>
 
       <article class="project" id="lmdb-archiver">
         <div>
-          <h3>LMDB Archiver</h3>
+          <h3><img src="assets/img/lmdb-archiver-icon.svg" alt="" width="36" height="36">LMDB Archiver</h3>
           <div class="meta">
             <span class="chip">아카이브 관리자</span>
             <span class="chip plain">Windows</span>
@@ -279,7 +293,7 @@ with env.begin() as txn:
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Luciora</span>
+    <span class="foot-brand"><img src="assets/img/luciora-emblem.svg" alt="" width="26" height="26">© 2026 Luciora</span>
     <a href="privacy/">개인정보 처리방침</a>
     <a href="https://github.com/embistel">GitHub</a>
     <a class="spacer" href="en/" hreflang="en" lang="en">English</a>

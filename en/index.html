@@ -15,8 +15,8 @@
 <meta property="og:description" content="Image-processing tools that work like magic: Deneb, Vyra and LMDB Archiver.">
 <meta property="og:url" content="https://www.luciora.kr/en/">
 <meta property="og:locale" content="en_US">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0e13" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf6ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#140c06" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/img/luciora-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
@@ -25,12 +25,11 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./" aria-label="Luciora home">
-      <img src="../assets/img/luciora-mark.svg" alt="" width="26" height="26">
-      <span>Luciora</span>
+      <img class="emblem" src="../assets/img/luciora-emblem.svg" alt="" width="40" height="40">
+      <img class="wordmark" src="../assets/img/luciora-wordmark.svg" alt="" width="63" height="46">
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#projects">Projects</a>
-      <a href="#htj2k">HTJ2K</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -40,91 +39,56 @@
 
 <main>
   <div class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="../assets/img/luciora-splash-1024.webp"
+           srcset="../assets/img/luciora-splash-640.webp 640w, ../assets/img/luciora-splash-1024.webp 1024w"
+           sizes="(max-width: 860px) 100vw, 760px" width="1024" height="1024" fetchpriority="high" alt="">
+    </div>
     <div class="wrap">
-      <p class="eyebrow">Vision Research</p>
-      <h1>Image-processing tools <br>that work like magic</h1>
-      <p class="lead">Not programs you have to configure and learn, but image-processing software that simply solves the problem.
-        All three projects are open source under the MIT licence and published on GitHub.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">See the projects</a>
-        <a class="btn" href="https://github.com/embistel">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          GitHub
-        </a>
+      <div class="hero-text">
+        <div class="lockup">
+          <img src="../assets/img/luciora-wordmark.svg" alt="Luciora" width="214" height="156">
+          <p class="lockup-sub">Vision Research</p>
+        </div>
+        <h1>Image-processing tools that work like magic</h1>
+        <div class="actions">
+          <a class="btn primary" href="#projects">See the projects</a>
+          <a class="btn" href="https://github.com/embistel">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </div>
       </div>
     </div>
   </div>
 
   <section class="alt" id="about">
     <div class="wrap">
-      <div class="section-head">
-        <h2>About</h2>
-        <p>Luciora researches and builds image-processing software. The goal is not programs that are hard to set up and use,
-          but tools that solve the problem as if by magic, and the name carries the image of a goddess for that reason.
-          The three tools published so far speed up the three steps where image data gets slow: putting it on screen,
-          making it smaller and keeping it for years.</p>
+      <div class="about">
+        <img class="about-emblem" src="../assets/img/luciora-emblem.svg" alt="" width="168" height="168">
+        <div class="section-head">
+          <h2>About</h2>
+          <p>Luciora researches and builds image-processing software. The goal is not programs that are hard to set up and use,
+            but tools that solve the problem as if by magic, and the name carries the image of a goddess for that reason.</p>
+        </div>
       </div>
       <div class="pillars">
         <a class="pillar" href="#deneb">
           <span class="verb">View</span>
-          <h3>Deneb</h3>
+          <h3><img src="../assets/img/deneb-icon.png" alt="" width="30" height="30">Deneb</h3>
           <p>Puts large images such as HTJ2K and JPEG 2000 on screen the moment it starts, down to the pixel values.</p>
         </a>
         <a class="pillar" href="#vyra">
           <span class="verb">Compress</span>
-          <h3>Vyra</h3>
-          <p>Builds 7z, zip and gz on the GPU, in standard formats that open on any PC.</p>
+          <h3><img src="../assets/img/vyra-icon.svg" alt="" width="30" height="30">Vyra</h3>
+          <p>Compresses and extracts on the GPU, in standard 7z and zip that open on any PC.</p>
         </a>
         <a class="pillar" href="#lmdb-archiver">
           <span class="verb">Store</span>
-          <h3>LMDB Archiver</h3>
+          <h3><img src="../assets/img/lmdb-archiver-icon.svg" alt="" width="30" height="30">LMDB Archiver</h3>
           <p>Packs the hundreds of thousands of files an inspection produces into one .lmdb that standard LMDB tools and Python read directly.</p>
         </a>
       </div>
-    </div>
-  </section>
-
-  <section id="htj2k">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">HTJ2K · .jph</p>
-        <h2>Smaller to store, far faster to read</h2>
-        <p>HTJ2K (High-Throughput JPEG 2000) is the fast version of JPEG 2000, standardised in 2019 as ISO/IEC 15444-15.
-          It stores images losslessly, so not a single pixel value changes, and it codes the image as small independent
-          blocks, so a GPU can decode thousands of them at once. Two cases, measured on real inspection images:</p>
-      </div>
-      <div class="cases">
-        <article class="case">
-          <div class="case-tag">Case 1 · BMP → JPH</div>
-          <h3>39% less storage</h3>
-          <p>193,841 inspection image frames (3.5 TB) converted to lossless JPH.</p>
-          <div class="bars" role="img" aria-label="Total size: 3,525 GB before, 2,136 GB as JPH">
-            <div class="bar-row"><span class="bar-label">Before</span><span class="bar-track"><span class="bar" style="width:100%"></span></span><span class="bar-value">3,525 GB</span></div>
-            <div class="bar-row hi"><span class="bar-label">JPH</span><span class="bar-track"><span class="bar" style="width:60.6%"></span></span><span class="bar-value">2,136 GB</span></div>
-          </div>
-          <ul class="case-notes">
-            <li>BMP files shrank to 41% of their size; even gzip-compressed BMP (.bmp.gz) shrank to 67%.</li>
-            <li>Each file was decoded again and checked pixel for pixel against the original before the original was deleted.</li>
-          </ul>
-        </article>
-        <article class="case">
-          <div class="case-tag">Case 2 · PNG → JPH</div>
-          <h3>Frames load about 12× faster</h3>
-          <p>Time to decode one 6400×4096 8-bit frame into memory.</p>
-          <div class="bars" role="img" aria-label="Decode time: PNG 388 ms, JPH on the CPU 160 ms, JPH on the GPU 32 ms">
-            <div class="bar-row"><span class="bar-label">PNG</span><span class="bar-track"><span class="bar" style="width:100%"></span></span><span class="bar-value">388 ms</span></div>
-            <div class="bar-row"><span class="bar-label">JPH · CPU</span><span class="bar-track"><span class="bar" style="width:41.2%"></span></span><span class="bar-value">160 ms</span></div>
-            <div class="bar-row hi"><span class="bar-label">JPH · GPU</span><span class="bar-track"><span class="bar" style="width:8.2%"></span></span><span class="bar-value">32 ms</span></div>
-          </div>
-          <ul class="case-notes">
-            <li>In PNG, the deflate stream and the row filters each depend on the data before them, so one image is hard to split across cores or a GPU.</li>
-            <li>The file size stays about the same as PNG (about 98%), and the pixels are bit-identical.</li>
-          </ul>
-        </article>
-      </div>
-      <p class="fn">Measured on a Xeon E5-2698 v3 with an RTX 3090, Windows 10. Decode times are from <code>deneb-cli bench</code>: the
-        fastest of 12 decodes, averaged over 2 real frames, with the files in the disk cache. GPU start-up (about 0.5 s) happens once
-        when a program starts and is not included. PNG decoded with libspng, JPH with OpenJPH (CPU) and NVIDIA nvJPEG2000 (GPU).</p>
     </div>
   </section>
 
@@ -141,7 +105,7 @@
           <div class="meta">
             <span class="chip">Image viewer</span>
             <span class="chip plain">Windows 10/11</span>
-            <span class="chip plain">v1.2.6</span>
+            <span class="chip plain">v1.5.0</span>
             <span class="chip plain">MIT</span>
           </div>
           <p>A fast GPU image viewer for Windows. For everyone it is a fast JPEG viewer; for professionals working with
@@ -188,43 +152,92 @@
           <figcaption>¹ Time from launch until the JPEG is visible on screen (median, lower is faster).
             Measured on a Xeon E5-2698 v3 with an RTX 3090, Windows 10.
             Glide (Speed Boost) was opened by Glide already running in the background; every other viewer was started fresh each time.
-            Method and full results: <a href="https://github.com/embistel/Deneb/blob/main/README.en.md#compared-with-other-viewers-jpeg">Deneb README</a></figcaption>
+            Method and full results: <a href="https://github.com/embistel/Deneb/blob/main/docs/performance.md#compared-with-other-viewers-jpeg">Deneb performance notes</a></figcaption>
         </figure>
+        <div class="giga">
+          <div class="case-tag">1.3-gigapixel JPEG</div>
+          <h4>The NASA Carina Nebula mosaic on screen in 2.3 s</h4>
+          <p>One 45680×28406 JPEG of 1.3 gigapixels (1.3 GB) from NASA's Roman Space Telescope: time from launch to the image on screen (median of 3, lower is better). Deneb decodes the whole image into memory and sends only the tiles on screen
+            to the GPU, so any part of it zooms straight down to the original pixels.</p>
+          <figure class="giga-sample">
+            <div class="giga-overview">
+              <img src="../assets/img/deneb-carina-overview.webp" width="1280" height="796" loading="lazy"
+                   alt="The whole Carina Nebula mosaic, with a small gold box on the red nebula at the right">
+              <span class="giga-mark" aria-hidden="true"></span>
+            </div>
+            <img src="../assets/img/deneb-carina-100.webp" width="1200" height="750" loading="lazy"
+                 alt="The part in the gold box at 100%: a cluster of stars inside the red nebula">
+            <figcaption>Left, the whole image; right, the small gold box on the left cut out at 100% (1200×750 pixels). Image: NASA, STScI, Caltech/IPAC (STScI release 2026-211a, Gum 31)</figcaption>
+          </figure>
+          <div class="bars wide" role="img" aria-label="Time to show a 1.3-gigapixel JPEG: Deneb 1.4.0 2.3 s, other viewers 17.1 to 42.9 s">
+            <div class="bar-row hi"><span class="bar-label">Deneb 1.4.0</span><span class="bar-track"><span class="bar" style="width:5.4%"></span></span><span class="bar-value">2.3 s</span></div>
+            <div class="bar-row"><span class="bar-label">QuickView 6.59</span><span class="bar-track"><span class="bar" style="width:39.9%"></span></span><span class="bar-value">17.1 s</span></div>
+            <div class="bar-row"><span class="bar-label">Glide 5.2.9</span><span class="bar-track"><span class="bar" style="width:40.6%"></span></span><span class="bar-value">17.4 s</span></div>
+            <div class="bar-row"><span class="bar-label">Imagine 2.6.5</span><span class="bar-track"><span class="bar" style="width:44.3%"></span></span><span class="bar-value">19.0 s</span></div>
+            <div class="bar-row"><span class="bar-label">ImageGlass 10.0.6</span><span class="bar-track"><span class="bar" style="width:50.6%"></span></span><span class="bar-value">21.7 s</span></div>
+            <div class="bar-row"><span class="bar-label">HoneyView 5.53</span><span class="bar-track"><span class="bar" style="width:58.0%"></span></span><span class="bar-value">24.9 s</span></div>
+            <div class="bar-row"><span class="bar-label">IrfanView 4.76</span><span class="bar-track"><span class="bar" style="width:59.7%"></span></span><span class="bar-value">25.6 s</span></div>
+            <div class="bar-row"><span class="bar-label">Windows Photo Viewer</span><span class="bar-track"><span class="bar" style="width:67.1%"></span></span><span class="bar-value">28.8 s</span></div>
+            <div class="bar-row"><span class="bar-label">FastStone 8.0</span><span class="bar-track"><span class="bar" style="width:81.8%"></span></span><span class="bar-value">35.1 s</span></div>
+            <div class="bar-row"><span class="bar-label">qView 7.1</span><span class="bar-track"><span class="bar" style="width:100.0%"></span></span><span class="bar-value">42.9 s</span></div>
+          </div>
+          <p class="fn">Measured on Xeon E5-2698 v3, RTX 3090, Windows 10. Every viewer was started fresh (Glide without Speed Boost); JPEGView, XnView MP and nomacs showed no image within 120 s. Details: <a href="https://github.com/embistel/Deneb/blob/main/docs/performance.md#compared-with-other-viewers-13-gigapixel-jpeg">Deneb performance notes</a></p>
+        </div>
       </article>
 
       <article class="project flip" id="vyra">
         <div>
-          <h3>Vyra</h3>
+          <h3><img src="../assets/img/vyra-icon.svg" alt="" width="36" height="36">Vyra</h3>
           <div class="meta">
             <span class="chip">GPU compression</span>
             <span class="chip plain">Windows</span>
-            <span class="chip plain">In development</span>
+            <span class="chip plain">v0.3</span>
             <span class="chip plain">MIT</span>
           </div>
-          <p>An archiver built on NVIDIA nvCOMP. It compresses on the GPU (or on all CPU cores) and writes
-            standard 7z, zip, .gz and .lz4, so other PCs open the results with 7-Zip, Windows Explorer or gzip.</p>
+          <p>An archiver that compresses (encodes) and extracts (decodes) on the GPU in parallel with NVIDIA nvCOMP.
+            It writes standard 7z, zip, gz and lz4, so other PCs open the results with 7-Zip or Windows Explorer.</p>
           <ul>
-            <li>A 4.0 GiB file to .7z in 1.31 s: 5.2× faster than 7-Zip's fastest preset (-mx1)²</li>
-            <li>Without a GPU it writes the same formats on all CPU cores; Auto picks whichever is faster</li>
-            <li>Explorer context menu (no admin rights), drag and drop, English and Korean UI, command-line tool</li>
+            <li>GPU encoding: data is cut into 64 KiB chunks that are compressed thousands at a time, with CRC32 and the archive framing done on the GPU too</li>
+            <li>GPU decoding: LZ4 and Zstd blocks are decoded in parallel on the GPU, and every checksum is verified</li>
+            <li>Without a GPU, or where the CPU is faster, it writes the same formats on all CPU cores (Auto)</li>
           </ul>
-          <p class="fn">² Measured on 2× Xeon E5-2698 v3, RTX 3090, NVMe SSD, Windows 10. Vyra trades ratio for speed, so
-            archives are larger than 7-Zip's LZMA2 (27.6% vs 12.2%).
-            Conditions: <a href="https://github.com/embistel/Vyra#performance-v02-measured">Vyra README</a></p>
           <div class="links">
             <a class="btn primary" href="https://github.com/embistel/Vyra">GitHub</a>
             <span class="note">Installer coming</span>
           </div>
         </div>
-        <figure class="shot">
-          <img src="../assets/img/vyra-main-window.webp" width="798" height="720" loading="lazy"
-               alt="Vyra main window: the contents of a .7z archive and the GPU in use">
+        <figure class="bench">
+          <div class="bench-card">
+            <table>
+              <caption><b>Compression</b> one 4.0 GiB file</caption>
+              <thead><tr><th>Tool</th><th>Time</th><th>vs 7-Zip</th></tr></thead>
+              <tbody>
+                <tr><td>7-Zip 26.02 <code>-mx1</code> (fastest preset)</td><td>6.81 s</td><td><span class="x">1×</span></td></tr>
+                <tr class="hi gpu"><td>Vyra .7z LZ4 · <b>GPU</b></td><td>1.76 s</td><td><span class="x">3.9×</span></td></tr>
+                <tr class="hi"><td>Vyra .7z LZ4 · Auto</td><td>1.31 s</td><td><span class="x">5.2×</span></td></tr>
+                <tr class="hi"><td>Vyra .7z Zstd · Auto</td><td>1.35 s</td><td><span class="x">5.0×</span></td></tr>
+                <tr class="hi"><td>Vyra .zip · Auto</td><td>1.48 s</td><td><span class="x">4.6×</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="bench-card">
+            <table>
+              <caption><b>Extraction</b> 4,043 files, 2.0 GiB</caption>
+              <thead><tr><th>Tool</th><th>Time</th><th>vs 7-Zip</th></tr></thead>
+              <tbody>
+                <tr><td>7-Zip 26.02 · .7z (Deflate)</td><td>24.5 s</td><td><span class="x">1×</span></td></tr>
+                <tr class="hi"><td>Vyra 0.3 .7z Zstd · Auto</td><td>3.8 s</td><td><span class="x">6.4×</span></td></tr>
+                <tr class="hi"><td>Vyra 0.3 .7z LZ4 · Auto</td><td>3.4 s</td><td><span class="x">7.2×</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption>2× Xeon E5-2698 v3 (32 cores), RTX 3090 (PCIe 3.0), NVMe SSD, Windows 10. Whole command, start to exit; median of 5 runs for compression and 3 for extraction. Auto picks the GPU or the CPU, whichever is faster for the machine and the data; on this 32-core PC it picked the CPU. The GPU row is forced onto the GPU (including about 0.45 s of CUDA start-up). Extraction was measured while another program kept 14 cores busy. Vyra trades ratio for speed, so archives are larger than 7-Zip's LZMA2 (LZ4 27.6%, Zstd 18.2% vs 12.2%). Conditions: <a href="https://github.com/embistel/Vyra#performance-measured-compression-with-v02">Vyra README</a></figcaption>
         </figure>
       </article>
 
       <article class="project" id="lmdb-archiver">
         <div>
-          <h3>LMDB Archiver</h3>
+          <h3><img src="../assets/img/lmdb-archiver-icon.svg" alt="" width="36" height="36">LMDB Archiver</h3>
           <div class="meta">
             <span class="chip">Archive manager</span>
             <span class="chip plain">Windows</span>
@@ -281,7 +294,7 @@ with env.begin() as txn:
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Luciora</span>
+    <span class="foot-brand"><img src="../assets/img/luciora-emblem.svg" alt="" width="26" height="26">© 2026 Luciora</span>
     <a href="privacy/">Privacy policy</a>
     <a href="https://github.com/embistel">GitHub</a>
     <a class="spacer" href="../" hreflang="ko" lang="ko">한국어</a>
